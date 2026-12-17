@@ -54,7 +54,6 @@ def mvo_gear_train(n_universes=30, max_iter=500):
     best_idx = np.argmin(fitness)
     return universes[best_idx].astype(int), fitness[best_idx]
 
-
 best_gears, min_error = mvo_gear_train()
 print(f"[Gear Train] Optimal Teeth [nA, nB, nC, nD]: {best_gears}")
 print(f"[Gear Train] Min Error: {min_error:.6e}")

@@ -1,0 +1,19 @@
+# Moi truong ao & cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+
+# Build & dong goi
+build/
+dist/
+release/
+*.spec
+
+# Ket qua xuat tu ung dung
+exports/
